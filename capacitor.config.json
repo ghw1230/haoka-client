@@ -1,0 +1,9 @@
+{
+  "appId": "cn.xhhaoka.client",
+  "appName": "浩卡通讯",
+  "webDir": "www",
+  "server": {
+    "url": "https://xhhaoka.cn",
+    "cleartext": false
+  }
+}
